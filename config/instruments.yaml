@@ -1,0 +1,6 @@
+instruments:
+  EURUSD: {base: EUR, quote: USD, pip_size: 0.0001, lot_step: 1000, min_units: 1000}
+  GBPUSD: {base: GBP, quote: USD, pip_size: 0.0001, lot_step: 1000, min_units: 1000}
+  USDJPY: {base: USD, quote: JPY, pip_size: 0.01, lot_step: 1000, min_units: 1000}
+  AUDUSD: {base: AUD, quote: USD, pip_size: 0.0001, lot_step: 1000, min_units: 1000}
+  USDCAD: {base: USD, quote: CAD, pip_size: 0.0001, lot_step: 1000, min_units: 1000}

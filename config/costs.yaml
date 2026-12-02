@@ -1,0 +1,23 @@
+# PLACEHOLDER cost model. EVERY number below is a placeholder, NOT real broker data.
+# Replace with measured values before trusting any backtest result.
+source: placeholder
+base_spread_pips:        # placeholder
+  EURUSD: 1.0
+  GBPUSD: 1.2
+  USDJPY: 1.0
+  AUDUSD: 1.2
+  USDCAD: 1.5
+commission_per_lot: 0.0   # placeholder
+slippage_pips: 0.2        # placeholder
+swap_per_lot_per_night:   # placeholder (long / short)
+  EURUSD: {long: 0.0, short: 0.0}
+  GBPUSD: {long: 0.0, short: 0.0}
+  USDJPY: {long: 0.0, short: 0.0}
+  AUDUSD: {long: 0.0, short: 0.0}
+  USDCAD: {long: 0.0, short: 0.0}
+hour_multipliers_utc:    # placeholder spread multiplier by UTC hour; unlisted hours = 1.0
+  21: 3.0
+  22: 3.0
+  23: 2.0
+  0: 1.5
+news_multiplier: 3.0     # placeholder

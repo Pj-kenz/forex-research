@@ -1,0 +1,8 @@
+# Risk limits. Set by the user on 2026-12-02.
+# This file is read-only to Claude after Task 7 approval.
+risk_per_trade_pct: 1.0
+max_total_open_risk_pct: 3.0
+max_single_currency_risk_pct: 2.0
+max_daily_loss_pct: 3.0
+one_position_per_instrument: true
+kill_switch_file: "KILL"
